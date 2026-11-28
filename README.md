@@ -1,1 +1,2 @@
-# zero-trust-file-sharing
+# Secure File Sharing
+Reconstructed local Streamlit demo. Set JWT_SECRET (32+ characters), USER_PASSWORD and ADMIN_PASSWORD in environment; run pip install -r requirements.txt and streamlit run app.py. Owner/admin authorization and SHA-256 checks precede downloads. SQLite stores file bytes. Run pytest. Not production zero trust: no TLS configuration, revocation, per-user sharing grants, audit trail or external identity provider; hashes do not defend against an attacker who can modify both data and digest. Tests not executed.
